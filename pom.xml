@@ -16,7 +16,7 @@
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <maven.compiler.release>25</maven.compiler.release>
         <jakartaee.version>11.0.0</jakartaee.version>
-        <tomcat.version>11.0.25</tomcat.version>
+        <tomcat.version>11.0.29</tomcat.version>
         <jstl.api.version>3.0.0</jstl.api.version>
         <jstl.impl.version>3.0.1</jstl.impl.version>
         <jackson.version>2.22.1</jackson.version>
